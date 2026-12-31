@@ -1,0 +1,1734 @@
+{
+  "fps": 30,
+  "timingSource": "word-boundary",
+  "characters": {
+    "maya": {
+      "name": "MAYA",
+      "voice": "en-US-AvaMultilingualNeural",
+      "pitch": "-5Hz",
+      "volume": 1.0
+    },
+    "theo": {
+      "name": "THEO",
+      "voice": "en-US-BrianMultilingualNeural",
+      "pitch": "-2Hz",
+      "volume": 0.94
+    }
+  },
+  "scenes": {
+    "night": {
+      "startFrame": 0,
+      "durationInFrames": 156,
+      "ratePercent": -6,
+      "rate": "-6%",
+      "voiceStartMs": 133.3,
+      "voiceEndMs": 4872.7,
+      "allowedSec": 4.8,
+      "sceneStartMs": 0.0,
+      "sceneEndMs": 5200.0,
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "We split everything fifty-fifty.",
+          "audio": "audio/story3d/voice/night-0-7c4d5569.mp3",
+          "startMs": 133.3,
+          "endMs": 2513.3,
+          "voiceStartMs": 133.3,
+          "voiceEndMs": 2513.3,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "We",
+              "startMs": 213.1,
+              "endMs": 359.4,
+              "speaker": "maya",
+              "phrase": "We split everything fifty-fifty."
+            },
+            {
+              "word": "split",
+              "startMs": 372.7,
+              "endMs": 838.1,
+              "speaker": "maya",
+              "phrase": "We split everything fifty-fifty."
+            },
+            {
+              "word": "everything",
+              "startMs": 1130.6,
+              "endMs": 1649.3,
+              "speaker": "maya",
+              "phrase": "We split everything fifty-fifty."
+            },
+            {
+              "word": "fifty-fifty",
+              "startMs": 1662.5,
+              "endMs": 2513.6,
+              "speaker": "maya",
+              "phrase": "We split everything fifty-fifty."
+            }
+          ]
+        },
+        {
+          "speaker": "theo",
+          "text": "So why does it still feel unfair?",
+          "audio": "audio/story3d/voice/night-1-b5d3f2ad.mp3",
+          "startMs": 2746.7,
+          "endMs": 4872.7,
+          "voiceStartMs": 2746.7,
+          "voiceEndMs": 4872.7,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "So",
+              "startMs": 2798.3,
+              "endMs": 2971.2,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "why",
+              "startMs": 2984.5,
+              "endMs": 3183.9,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "does",
+              "startMs": 3197.2,
+              "endMs": 3356.8,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "it",
+              "startMs": 3370.1,
+              "endMs": 3476.5,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "still",
+              "startMs": 3489.8,
+              "endMs": 3795.6,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "feel",
+              "startMs": 3808.9,
+              "endMs": 4168.0,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            },
+            {
+              "word": "unfair",
+              "startMs": 4181.3,
+              "endMs": 4872.8,
+              "speaker": "theo",
+              "phrase": "So why does it still feel unfair?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "We",
+          "startMs": 213.1,
+          "endMs": 359.4,
+          "speaker": "maya",
+          "phrase": "We split everything fifty-fifty."
+        },
+        {
+          "word": "split",
+          "startMs": 372.7,
+          "endMs": 838.1,
+          "speaker": "maya",
+          "phrase": "We split everything fifty-fifty."
+        },
+        {
+          "word": "everything",
+          "startMs": 1130.6,
+          "endMs": 1649.3,
+          "speaker": "maya",
+          "phrase": "We split everything fifty-fifty."
+        },
+        {
+          "word": "fifty-fifty",
+          "startMs": 1662.5,
+          "endMs": 2513.6,
+          "speaker": "maya",
+          "phrase": "We split everything fifty-fifty."
+        },
+        {
+          "word": "So",
+          "startMs": 2798.3,
+          "endMs": 2971.2,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "why",
+          "startMs": 2984.5,
+          "endMs": 3183.9,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "does",
+          "startMs": 3197.2,
+          "endMs": 3356.8,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "it",
+          "startMs": 3370.1,
+          "endMs": 3476.5,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "still",
+          "startMs": 3489.8,
+          "endMs": 3795.6,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "feel",
+          "startMs": 3808.9,
+          "endMs": 4168.0,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        },
+        {
+          "word": "unfair",
+          "startMs": 4181.3,
+          "endMs": 4872.8,
+          "speaker": "theo",
+          "phrase": "So why does it still feel unfair?"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "We split everything fifty-fifty.",
+          "speaker": "maya",
+          "lineIndex": 0,
+          "startMs": 78.3,
+          "endMs": 2732.7,
+          "startWord": 0,
+          "endWord": 3
+        },
+        {
+          "text": "So why does it still feel unfair?",
+          "speaker": "theo",
+          "lineIndex": 1,
+          "startMs": 2691.7,
+          "endMs": 5132.7,
+          "startWord": 4,
+          "endWord": 10
+        }
+      ]
+    },
+    "phone": {
+      "startFrame": 156,
+      "durationInFrames": 108,
+      "ratePercent": -4,
+      "rate": "-4%",
+      "voiceStartMs": 5333.3,
+      "voiceEndMs": 8452.0,
+      "allowedSec": 3.2,
+      "sceneStartMs": 5200.0,
+      "sceneEndMs": 8800.0,
+      "lines": [
+        {
+          "speaker": "theo",
+          "text": "I remember the groceries.",
+          "audio": "audio/story3d/voice/phone-0-11b64b4c.mp3",
+          "startMs": 5333.3,
+          "endMs": 6883.3,
+          "voiceStartMs": 5333.3,
+          "voiceEndMs": 6883.3,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "I",
+              "startMs": 5424.5,
+              "endMs": 5489.6,
+              "speaker": "theo",
+              "phrase": "I remember the groceries."
+            },
+            {
+              "word": "remember",
+              "startMs": 5502.6,
+              "endMs": 5958.3,
+              "speaker": "theo",
+              "phrase": "I remember the groceries."
+            },
+            {
+              "word": "the",
+              "startMs": 5971.3,
+              "endMs": 6062.5,
+              "speaker": "theo",
+              "phrase": "I remember the groceries."
+            },
+            {
+              "word": "groceries",
+              "startMs": 6075.5,
+              "endMs": 6882.8,
+              "speaker": "theo",
+              "phrase": "I remember the groceries."
+            }
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "I remember the bills.",
+          "audio": "audio/story3d/voice/phone-1-877af137.mp3",
+          "startMs": 7150.0,
+          "endMs": 8452.0,
+          "voiceStartMs": 7150.0,
+          "voiceEndMs": 8452.0,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "I",
+              "startMs": 7241.2,
+              "endMs": 7423.5,
+              "speaker": "maya",
+              "phrase": "I remember the bills."
+            },
+            {
+              "word": "remember",
+              "startMs": 7436.5,
+              "endMs": 7788.0,
+              "speaker": "maya",
+              "phrase": "I remember the bills."
+            },
+            {
+              "word": "the",
+              "startMs": 7801.0,
+              "endMs": 7892.2,
+              "speaker": "maya",
+              "phrase": "I remember the bills."
+            },
+            {
+              "word": "bills",
+              "startMs": 7892.2,
+              "endMs": 8452.1,
+              "speaker": "maya",
+              "phrase": "I remember the bills."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "I",
+          "startMs": 5424.5,
+          "endMs": 5489.6,
+          "speaker": "theo",
+          "phrase": "I remember the groceries."
+        },
+        {
+          "word": "remember",
+          "startMs": 5502.6,
+          "endMs": 5958.3,
+          "speaker": "theo",
+          "phrase": "I remember the groceries."
+        },
+        {
+          "word": "the",
+          "startMs": 5971.3,
+          "endMs": 6062.5,
+          "speaker": "theo",
+          "phrase": "I remember the groceries."
+        },
+        {
+          "word": "groceries",
+          "startMs": 6075.5,
+          "endMs": 6882.8,
+          "speaker": "theo",
+          "phrase": "I remember the groceries."
+        },
+        {
+          "word": "I",
+          "startMs": 7241.2,
+          "endMs": 7423.5,
+          "speaker": "maya",
+          "phrase": "I remember the bills."
+        },
+        {
+          "word": "remember",
+          "startMs": 7436.5,
+          "endMs": 7788.0,
+          "speaker": "maya",
+          "phrase": "I remember the bills."
+        },
+        {
+          "word": "the",
+          "startMs": 7801.0,
+          "endMs": 7892.2,
+          "speaker": "maya",
+          "phrase": "I remember the bills."
+        },
+        {
+          "word": "bills",
+          "startMs": 7892.2,
+          "endMs": 8452.1,
+          "speaker": "maya",
+          "phrase": "I remember the bills."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "I remember the groceries.",
+          "speaker": "theo",
+          "lineIndex": 0,
+          "startMs": 5278.3,
+          "endMs": 7136.0,
+          "startWord": 0,
+          "endWord": 3
+        },
+        {
+          "text": "I remember the bills.",
+          "speaker": "maya",
+          "lineIndex": 1,
+          "startMs": 7095.0,
+          "endMs": 8712.0,
+          "startWord": 4,
+          "endWord": 7
+        }
+      ]
+    },
+    "walk": {
+      "startFrame": 264,
+      "durationInFrames": 120,
+      "ratePercent": -6,
+      "rate": "-6%",
+      "voiceStartMs": 9000.0,
+      "voiceEndMs": 11401.3,
+      "allowedSec": 3.533,
+      "sceneStartMs": 8800.0,
+      "sceneEndMs": 12800.0,
+      "lines": [
+        {
+          "speaker": "theo",
+          "text": "Kitchen table?",
+          "audio": "audio/story3d/voice/walk-0-21867742.mp3",
+          "startMs": 9000.0,
+          "endMs": 10011.0,
+          "voiceStartMs": 9000.0,
+          "voiceEndMs": 10011.0,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "Kitchen",
+              "startMs": 9066.5,
+              "endMs": 9412.2,
+              "speaker": "theo",
+              "phrase": "Kitchen table?"
+            },
+            {
+              "word": "table",
+              "startMs": 9425.5,
+              "endMs": 10010.7,
+              "speaker": "theo",
+              "phrase": "Kitchen table?"
+            }
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Kitchen table.",
+          "audio": "audio/story3d/voice/walk-1-4351d439.mp3",
+          "startMs": 10244.3,
+          "endMs": 11401.3,
+          "voiceStartMs": 10244.3,
+          "voiceEndMs": 11401.3,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "Kitchen",
+              "startMs": 10324.1,
+              "endMs": 10802.8,
+              "speaker": "maya",
+              "phrase": "Kitchen table."
+            },
+            {
+              "word": "table",
+              "startMs": 10816.1,
+              "endMs": 11401.2,
+              "speaker": "maya",
+              "phrase": "Kitchen table."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Kitchen",
+          "startMs": 9066.5,
+          "endMs": 9412.2,
+          "speaker": "theo",
+          "phrase": "Kitchen table?"
+        },
+        {
+          "word": "table",
+          "startMs": 9425.5,
+          "endMs": 10010.7,
+          "speaker": "theo",
+          "phrase": "Kitchen table?"
+        },
+        {
+          "word": "Kitchen",
+          "startMs": 10324.1,
+          "endMs": 10802.8,
+          "speaker": "maya",
+          "phrase": "Kitchen table."
+        },
+        {
+          "word": "table",
+          "startMs": 10816.1,
+          "endMs": 11401.2,
+          "speaker": "maya",
+          "phrase": "Kitchen table."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Kitchen table?",
+          "speaker": "theo",
+          "lineIndex": 0,
+          "startMs": 8945.0,
+          "endMs": 10230.3,
+          "startWord": 0,
+          "endWord": 1
+        },
+        {
+          "text": "Kitchen table.",
+          "speaker": "maya",
+          "lineIndex": 1,
+          "startMs": 10189.3,
+          "endMs": 11661.3,
+          "startWord": 2,
+          "endWord": 3
+        }
+      ]
+    },
+    "rent": {
+      "startFrame": 384,
+      "durationInFrames": 162,
+      "ratePercent": -6,
+      "rate": "-6%",
+      "voiceStartMs": 12933.3,
+      "voiceEndMs": 17833.7,
+      "allowedSec": 5.0,
+      "sceneStartMs": 12800.0,
+      "sceneEndMs": 18200.0,
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Rent is two thousand a month.",
+          "audio": "audio/story3d/voice/rent-0-52892c8a.mp3",
+          "startMs": 12933.3,
+          "endMs": 15486.3,
+          "voiceStartMs": 12933.3,
+          "voiceEndMs": 15486.3,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "Rent",
+              "startMs": 13013.1,
+              "endMs": 13531.7,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            },
+            {
+              "word": "is",
+              "startMs": 13651.4,
+              "endMs": 14116.8,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            },
+            {
+              "word": "two",
+              "startMs": 14289.7,
+              "endMs": 14568.9,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            },
+            {
+              "word": "thousand",
+              "startMs": 14582.2,
+              "endMs": 15007.8,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            },
+            {
+              "word": "a",
+              "startMs": 15007.8,
+              "endMs": 15034.3,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            },
+            {
+              "word": "month",
+              "startMs": 15047.7,
+              "endMs": 15486.5,
+              "speaker": "maya",
+              "phrase": "Rent is two thousand a month."
+            }
+          ]
+        },
+        {
+          "speaker": "theo",
+          "text": "Fifty-fifty. Like always.",
+          "audio": "audio/story3d/voice/rent-1-7c3e55bb.mp3",
+          "startMs": 15719.7,
+          "endMs": 17833.7,
+          "voiceStartMs": 15719.7,
+          "voiceEndMs": 17833.7,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "Fifty-fifty",
+              "startMs": 15812.8,
+              "endMs": 16677.2,
+              "speaker": "theo",
+              "phrase": "Fifty-fifty. Like always."
+            },
+            {
+              "word": "Like",
+              "startMs": 17076.1,
+              "endMs": 17248.9,
+              "speaker": "theo",
+              "phrase": "Fifty-fifty. Like always."
+            },
+            {
+              "word": "always",
+              "startMs": 17262.2,
+              "endMs": 17834.0,
+              "speaker": "theo",
+              "phrase": "Fifty-fifty. Like always."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Rent",
+          "startMs": 13013.1,
+          "endMs": 13531.7,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "is",
+          "startMs": 13651.4,
+          "endMs": 14116.8,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "two",
+          "startMs": 14289.7,
+          "endMs": 14568.9,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "thousand",
+          "startMs": 14582.2,
+          "endMs": 15007.8,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "a",
+          "startMs": 15007.8,
+          "endMs": 15034.3,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "month",
+          "startMs": 15047.7,
+          "endMs": 15486.5,
+          "speaker": "maya",
+          "phrase": "Rent is two thousand a month."
+        },
+        {
+          "word": "Fifty-fifty",
+          "startMs": 15812.8,
+          "endMs": 16677.2,
+          "speaker": "theo",
+          "phrase": "Fifty-fifty. Like always."
+        },
+        {
+          "word": "Like",
+          "startMs": 17076.1,
+          "endMs": 17248.9,
+          "speaker": "theo",
+          "phrase": "Fifty-fifty. Like always."
+        },
+        {
+          "word": "always",
+          "startMs": 17262.2,
+          "endMs": 17834.0,
+          "speaker": "theo",
+          "phrase": "Fifty-fifty. Like always."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Rent is two thousand a month.",
+          "speaker": "maya",
+          "lineIndex": 0,
+          "startMs": 12878.3,
+          "endMs": 15705.7,
+          "startWord": 0,
+          "endWord": 5
+        },
+        {
+          "text": "Fifty-fifty. Like always.",
+          "speaker": "theo",
+          "lineIndex": 1,
+          "startMs": 15664.7,
+          "endMs": 18093.7,
+          "startWord": 6,
+          "endWord": 8
+        }
+      ]
+    },
+    "split": {
+      "startFrame": 546,
+      "durationInFrames": 210,
+      "ratePercent": -4,
+      "rate": "-4%",
+      "voiceStartMs": 18333.3,
+      "voiceEndMs": 24868.0,
+      "allowedSec": 6.6,
+      "sceneStartMs": 18200.0,
+      "sceneEndMs": 25200.0,
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Your half is a quarter of your pay.",
+          "audio": "audio/story3d/voice/split-0-bca20858.mp3",
+          "startMs": 18333.3,
+          "endMs": 20364.3,
+          "voiceStartMs": 18333.3,
+          "voiceEndMs": 20364.3,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "Your",
+              "startMs": 18385.4,
+              "endMs": 18528.6,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "half",
+              "startMs": 18541.6,
+              "endMs": 18984.3,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "is",
+              "startMs": 19062.5,
+              "endMs": 19257.8,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "a",
+              "startMs": 19270.8,
+              "endMs": 19322.9,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "quarter",
+              "startMs": 19335.9,
+              "endMs": 19726.5,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "of",
+              "startMs": 19739.5,
+              "endMs": 19804.7,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "your",
+              "startMs": 19817.7,
+              "endMs": 19947.9,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            },
+            {
+              "word": "pay",
+              "startMs": 19960.9,
+              "endMs": 20364.6,
+              "speaker": "maya",
+              "phrase": "Your half is a quarter of your pay."
+            }
+          ]
+        },
+        {
+          "speaker": "theo",
+          "text": "Yours is only seventeen percent.",
+          "audio": "audio/story3d/voice/split-1-465dc795.mp3",
+          "startMs": 20597.7,
+          "endMs": 22915.7,
+          "voiceStartMs": 20597.7,
+          "voiceEndMs": 22915.7,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "Yours",
+              "startMs": 20688.9,
+              "endMs": 21118.6,
+              "speaker": "theo",
+              "phrase": "Yours is only seventeen percent."
+            },
+            {
+              "word": "is",
+              "startMs": 21131.6,
+              "endMs": 21326.9,
+              "speaker": "theo",
+              "phrase": "Yours is only seventeen percent."
+            },
+            {
+              "word": "only",
+              "startMs": 21339.9,
+              "endMs": 21665.4,
+              "speaker": "theo",
+              "phrase": "Yours is only seventeen percent."
+            },
+            {
+              "word": "seventeen",
+              "startMs": 21678.5,
+              "endMs": 22290.5,
+              "speaker": "theo",
+              "phrase": "Yours is only seventeen percent."
+            },
+            {
+              "word": "percent",
+              "startMs": 22303.5,
+              "endMs": 22915.5,
+              "speaker": "theo",
+              "phrase": "Yours is only seventeen percent."
+            }
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Fifty-fifty isn't fair.",
+          "audio": "audio/story3d/voice/split-2-db800f89.mp3",
+          "startMs": 23149.0,
+          "endMs": 24868.0,
+          "voiceStartMs": 23149.0,
+          "voiceEndMs": 24868.0,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "Fifty-fifty",
+              "startMs": 23318.3,
+              "endMs": 24151.6,
+              "speaker": "maya",
+              "phrase": "Fifty-fifty isn't fair."
+            },
+            {
+              "word": "isn't",
+              "startMs": 24164.6,
+              "endMs": 24425.0,
+              "speaker": "maya",
+              "phrase": "Fifty-fifty isn't fair."
+            },
+            {
+              "word": "fair",
+              "startMs": 24438.1,
+              "endMs": 24867.8,
+              "speaker": "maya",
+              "phrase": "Fifty-fifty isn't fair."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "startMs": 18385.4,
+          "endMs": 18528.6,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "half",
+          "startMs": 18541.6,
+          "endMs": 18984.3,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "is",
+          "startMs": 19062.5,
+          "endMs": 19257.8,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "a",
+          "startMs": 19270.8,
+          "endMs": 19322.9,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "quarter",
+          "startMs": 19335.9,
+          "endMs": 19726.5,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "of",
+          "startMs": 19739.5,
+          "endMs": 19804.7,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "your",
+          "startMs": 19817.7,
+          "endMs": 19947.9,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "pay",
+          "startMs": 19960.9,
+          "endMs": 20364.6,
+          "speaker": "maya",
+          "phrase": "Your half is a quarter of your pay."
+        },
+        {
+          "word": "Yours",
+          "startMs": 20688.9,
+          "endMs": 21118.6,
+          "speaker": "theo",
+          "phrase": "Yours is only seventeen percent."
+        },
+        {
+          "word": "is",
+          "startMs": 21131.6,
+          "endMs": 21326.9,
+          "speaker": "theo",
+          "phrase": "Yours is only seventeen percent."
+        },
+        {
+          "word": "only",
+          "startMs": 21339.9,
+          "endMs": 21665.4,
+          "speaker": "theo",
+          "phrase": "Yours is only seventeen percent."
+        },
+        {
+          "word": "seventeen",
+          "startMs": 21678.5,
+          "endMs": 22290.5,
+          "speaker": "theo",
+          "phrase": "Yours is only seventeen percent."
+        },
+        {
+          "word": "percent",
+          "startMs": 22303.5,
+          "endMs": 22915.5,
+          "speaker": "theo",
+          "phrase": "Yours is only seventeen percent."
+        },
+        {
+          "word": "Fifty-fifty",
+          "startMs": 23318.3,
+          "endMs": 24151.6,
+          "speaker": "maya",
+          "phrase": "Fifty-fifty isn't fair."
+        },
+        {
+          "word": "isn't",
+          "startMs": 24164.6,
+          "endMs": 24425.0,
+          "speaker": "maya",
+          "phrase": "Fifty-fifty isn't fair."
+        },
+        {
+          "word": "fair",
+          "startMs": 24438.1,
+          "endMs": 24867.8,
+          "speaker": "maya",
+          "phrase": "Fifty-fifty isn't fair."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Your half is a quarter of your pay.",
+          "speaker": "maya",
+          "lineIndex": 0,
+          "startMs": 18278.3,
+          "endMs": 20583.7,
+          "startWord": 0,
+          "endWord": 7
+        },
+        {
+          "text": "Yours is only seventeen percent.",
+          "speaker": "theo",
+          "lineIndex": 1,
+          "startMs": 20542.7,
+          "endMs": 23135.0,
+          "startWord": 8,
+          "endWord": 12
+        },
+        {
+          "text": "Fifty-fifty isn't fair.",
+          "speaker": "maya",
+          "lineIndex": 2,
+          "startMs": 23094.0,
+          "endMs": 25128.0,
+          "startWord": 13,
+          "endWord": 15
+        }
+      ]
+    },
+    "lamp": {
+      "startFrame": 756,
+      "durationInFrames": 108,
+      "ratePercent": -4,
+      "rate": "-4%",
+      "voiceStartMs": 25333.3,
+      "voiceEndMs": 28347.0,
+      "allowedSec": 3.2,
+      "sceneStartMs": 25200.0,
+      "sceneEndMs": 28800.0,
+      "lines": [
+        {
+          "speaker": "theo",
+          "text": "So what do we do?",
+          "audio": "audio/story3d/voice/lamp-0-207660fd.mp3",
+          "startMs": 25333.3,
+          "endMs": 26465.3,
+          "voiceStartMs": 25333.3,
+          "voiceEndMs": 26465.3,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "So",
+              "startMs": 25384.3,
+              "endMs": 25592.7,
+              "speaker": "theo",
+              "phrase": "So what do we do?"
+            },
+            {
+              "word": "what",
+              "startMs": 25605.7,
+              "endMs": 25775.0,
+              "speaker": "theo",
+              "phrase": "So what do we do?"
+            },
+            {
+              "word": "do",
+              "startMs": 25788.0,
+              "endMs": 25879.2,
+              "speaker": "theo",
+              "phrase": "So what do we do?"
+            },
+            {
+              "word": "we",
+              "startMs": 25892.2,
+              "endMs": 26048.4,
+              "speaker": "theo",
+              "phrase": "So what do we do?"
+            },
+            {
+              "word": "do",
+              "startMs": 26061.4,
+              "endMs": 26465.1,
+              "speaker": "theo",
+              "phrase": "So what do we do?"
+            }
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "We try one calm table.",
+          "audio": "audio/story3d/voice/lamp-1-072aeab7.mp3",
+          "startMs": 26732.0,
+          "endMs": 28347.0,
+          "voiceStartMs": 26732.0,
+          "voiceEndMs": 28347.0,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "We",
+              "startMs": 26810.1,
+              "endMs": 26927.3,
+              "speaker": "maya",
+              "phrase": "We try one calm table."
+            },
+            {
+              "word": "try",
+              "startMs": 26940.3,
+              "endMs": 27265.9,
+              "speaker": "maya",
+              "phrase": "We try one calm table."
+            },
+            {
+              "word": "one",
+              "startMs": 27265.9,
+              "endMs": 27487.2,
+              "speaker": "maya",
+              "phrase": "We try one calm table."
+            },
+            {
+              "word": "calm",
+              "startMs": 27500.2,
+              "endMs": 27825.8,
+              "speaker": "maya",
+              "phrase": "We try one calm table."
+            },
+            {
+              "word": "table",
+              "startMs": 27838.8,
+              "endMs": 28346.6,
+              "speaker": "maya",
+              "phrase": "We try one calm table."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "So",
+          "startMs": 25384.3,
+          "endMs": 25592.7,
+          "speaker": "theo",
+          "phrase": "So what do we do?"
+        },
+        {
+          "word": "what",
+          "startMs": 25605.7,
+          "endMs": 25775.0,
+          "speaker": "theo",
+          "phrase": "So what do we do?"
+        },
+        {
+          "word": "do",
+          "startMs": 25788.0,
+          "endMs": 25879.2,
+          "speaker": "theo",
+          "phrase": "So what do we do?"
+        },
+        {
+          "word": "we",
+          "startMs": 25892.2,
+          "endMs": 26048.4,
+          "speaker": "theo",
+          "phrase": "So what do we do?"
+        },
+        {
+          "word": "do",
+          "startMs": 26061.4,
+          "endMs": 26465.1,
+          "speaker": "theo",
+          "phrase": "So what do we do?"
+        },
+        {
+          "word": "We",
+          "startMs": 26810.1,
+          "endMs": 26927.3,
+          "speaker": "maya",
+          "phrase": "We try one calm table."
+        },
+        {
+          "word": "try",
+          "startMs": 26940.3,
+          "endMs": 27265.9,
+          "speaker": "maya",
+          "phrase": "We try one calm table."
+        },
+        {
+          "word": "one",
+          "startMs": 27265.9,
+          "endMs": 27487.2,
+          "speaker": "maya",
+          "phrase": "We try one calm table."
+        },
+        {
+          "word": "calm",
+          "startMs": 27500.2,
+          "endMs": 27825.8,
+          "speaker": "maya",
+          "phrase": "We try one calm table."
+        },
+        {
+          "word": "table",
+          "startMs": 27838.8,
+          "endMs": 28346.6,
+          "speaker": "maya",
+          "phrase": "We try one calm table."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "So what do we do?",
+          "speaker": "theo",
+          "lineIndex": 0,
+          "startMs": 25278.3,
+          "endMs": 26718.0,
+          "startWord": 0,
+          "endWord": 4
+        },
+        {
+          "text": "We try one calm table.",
+          "speaker": "maya",
+          "lineIndex": 1,
+          "startMs": 26677.0,
+          "endMs": 28607.0,
+          "startWord": 5,
+          "endWord": 9
+        }
+      ]
+    },
+    "pages": {
+      "startFrame": 864,
+      "durationInFrames": 282,
+      "ratePercent": -4,
+      "rate": "-4%",
+      "voiceStartMs": 28933.3,
+      "voiceEndMs": 37589.7,
+      "allowedSec": 9.0,
+      "sceneStartMs": 28800.0,
+      "sceneEndMs": 38200.0,
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "One page maps both incomes. The other tracks shared receipts.",
+          "audio": "audio/story3d/voice/pages-0-5eefba36.mp3",
+          "startMs": 28933.3,
+          "endMs": 33334.3,
+          "voiceStartMs": 28933.3,
+          "voiceEndMs": 33334.3,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "One",
+              "startMs": 28998.4,
+              "endMs": 29271.9,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "page",
+              "startMs": 29284.9,
+              "endMs": 29688.5,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "maps",
+              "startMs": 29701.5,
+              "endMs": 30157.3,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "both",
+              "startMs": 30170.3,
+              "endMs": 30443.8,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "incomes",
+              "startMs": 30456.8,
+              "endMs": 31185.9,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "The",
+              "startMs": 31589.5,
+              "endMs": 31693.7,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "other",
+              "startMs": 31706.8,
+              "endMs": 31941.1,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "tracks",
+              "startMs": 31941.1,
+              "endMs": 32331.8,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "shared",
+              "startMs": 32331.8,
+              "endMs": 32683.3,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            },
+            {
+              "word": "receipts",
+              "startMs": 32683.3,
+              "endMs": 33334.3,
+              "speaker": "maya",
+              "phrase": "One page maps both incomes. The other tracks shared receipts."
+            }
+          ]
+        },
+        {
+          "speaker": "theo",
+          "text": "So the split shifts to sixty-forty, instead of fifty-fifty.",
+          "audio": "audio/story3d/voice/pages-1-d9972f42.mp3",
+          "startMs": 33567.7,
+          "endMs": 37589.7,
+          "voiceStartMs": 33567.7,
+          "voiceEndMs": 37589.7,
+          "rate": "-4%",
+          "ratePercent": -4,
+          "words": [
+            {
+              "word": "So",
+              "startMs": 33618.7,
+              "endMs": 33788.0,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "the",
+              "startMs": 33801.0,
+              "endMs": 33892.2,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "split",
+              "startMs": 33905.2,
+              "endMs": 34256.8,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "shifts",
+              "startMs": 34269.8,
+              "endMs": 34751.6,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "to",
+              "startMs": 34764.6,
+              "endMs": 34894.8,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "sixty-forty",
+              "startMs": 34907.8,
+              "endMs": 35793.2,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "instead",
+              "startMs": 36196.9,
+              "endMs": 36600.5,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "of",
+              "startMs": 36613.5,
+              "endMs": 36717.7,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            },
+            {
+              "word": "fifty-fifty",
+              "startMs": 36730.7,
+              "endMs": 37590.1,
+              "speaker": "theo",
+              "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "One",
+          "startMs": 28998.4,
+          "endMs": 29271.9,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "page",
+          "startMs": 29284.9,
+          "endMs": 29688.5,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "maps",
+          "startMs": 29701.5,
+          "endMs": 30157.3,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "both",
+          "startMs": 30170.3,
+          "endMs": 30443.8,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "incomes",
+          "startMs": 30456.8,
+          "endMs": 31185.9,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "The",
+          "startMs": 31589.5,
+          "endMs": 31693.7,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "other",
+          "startMs": 31706.8,
+          "endMs": 31941.1,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "tracks",
+          "startMs": 31941.1,
+          "endMs": 32331.8,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "shared",
+          "startMs": 32331.8,
+          "endMs": 32683.3,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "receipts",
+          "startMs": 32683.3,
+          "endMs": 33334.3,
+          "speaker": "maya",
+          "phrase": "One page maps both incomes. The other tracks shared receipts."
+        },
+        {
+          "word": "So",
+          "startMs": 33618.7,
+          "endMs": 33788.0,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "the",
+          "startMs": 33801.0,
+          "endMs": 33892.2,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "split",
+          "startMs": 33905.2,
+          "endMs": 34256.8,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "shifts",
+          "startMs": 34269.8,
+          "endMs": 34751.6,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "to",
+          "startMs": 34764.6,
+          "endMs": 34894.8,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "sixty-forty",
+          "startMs": 34907.8,
+          "endMs": 35793.2,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "instead",
+          "startMs": 36196.9,
+          "endMs": 36600.5,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "of",
+          "startMs": 36613.5,
+          "endMs": 36717.7,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        },
+        {
+          "word": "fifty-fifty",
+          "startMs": 36730.7,
+          "endMs": 37590.1,
+          "speaker": "theo",
+          "phrase": "So the split shifts to sixty-forty, instead of fifty-fifty."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "One page maps both incomes. The other tracks shared receipts.",
+          "speaker": "maya",
+          "lineIndex": 0,
+          "startMs": 28878.3,
+          "endMs": 33553.7,
+          "startWord": 0,
+          "endWord": 9
+        },
+        {
+          "text": "So the split shifts to sixty-forty, instead of fifty-fifty.",
+          "speaker": "theo",
+          "lineIndex": 1,
+          "startMs": 33512.7,
+          "endMs": 37849.7,
+          "startWord": 10,
+          "endWord": 18
+        }
+      ]
+    },
+    "sofa": {
+      "startFrame": 1146,
+      "durationInFrames": 180,
+      "ratePercent": -6,
+      "rate": "-6%",
+      "voiceStartMs": 38333.3,
+      "voiceEndMs": 42548.0,
+      "allowedSec": 5.533,
+      "sceneStartMs": 38200.0,
+      "sceneEndMs": 44200.0,
+      "lines": [
+        {
+          "speaker": "theo",
+          "text": "Same bills, same home.",
+          "audio": "audio/story3d/voice/sofa-0-6feb0655.mp3",
+          "startMs": 38333.3,
+          "endMs": 39916.3,
+          "voiceStartMs": 38333.3,
+          "voiceEndMs": 39916.3,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "Same",
+              "startMs": 38413.1,
+              "endMs": 38732.3,
+              "speaker": "theo",
+              "phrase": "Same bills, same home."
+            },
+            {
+              "word": "bills",
+              "startMs": 38745.5,
+              "endMs": 39157.8,
+              "speaker": "theo",
+              "phrase": "Same bills, same home."
+            },
+            {
+              "word": "same",
+              "startMs": 39171.1,
+              "endMs": 39490.2,
+              "speaker": "theo",
+              "phrase": "Same bills, same home."
+            },
+            {
+              "word": "home",
+              "startMs": 39503.5,
+              "endMs": 39915.8,
+              "speaker": "theo",
+              "phrase": "Same bills, same home."
+            }
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "And a completely different feeling.",
+          "audio": "audio/story3d/voice/sofa-1-37d6e594.mp3",
+          "startMs": 40183.0,
+          "endMs": 42548.0,
+          "voiceStartMs": 40183.0,
+          "voiceEndMs": 42548.0,
+          "rate": "-6%",
+          "ratePercent": -6,
+          "words": [
+            {
+              "word": "And",
+              "startMs": 40234.6,
+              "endMs": 40713.3,
+              "speaker": "maya",
+              "phrase": "And a completely different feeling."
+            },
+            {
+              "word": "a",
+              "startMs": 40872.9,
+              "endMs": 40952.7,
+              "speaker": "maya",
+              "phrase": "And a completely different feeling."
+            },
+            {
+              "word": "completely",
+              "startMs": 40952.7,
+              "endMs": 41657.5,
+              "speaker": "maya",
+              "phrase": "And a completely different feeling."
+            },
+            {
+              "word": "different",
+              "startMs": 41670.8,
+              "endMs": 41989.9,
+              "speaker": "maya",
+              "phrase": "And a completely different feeling."
+            },
+            {
+              "word": "feeling",
+              "startMs": 41989.9,
+              "endMs": 42548.4,
+              "speaker": "maya",
+              "phrase": "And a completely different feeling."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Same",
+          "startMs": 38413.1,
+          "endMs": 38732.3,
+          "speaker": "theo",
+          "phrase": "Same bills, same home."
+        },
+        {
+          "word": "bills",
+          "startMs": 38745.5,
+          "endMs": 39157.8,
+          "speaker": "theo",
+          "phrase": "Same bills, same home."
+        },
+        {
+          "word": "same",
+          "startMs": 39171.1,
+          "endMs": 39490.2,
+          "speaker": "theo",
+          "phrase": "Same bills, same home."
+        },
+        {
+          "word": "home",
+          "startMs": 39503.5,
+          "endMs": 39915.8,
+          "speaker": "theo",
+          "phrase": "Same bills, same home."
+        },
+        {
+          "word": "And",
+          "startMs": 40234.6,
+          "endMs": 40713.3,
+          "speaker": "maya",
+          "phrase": "And a completely different feeling."
+        },
+        {
+          "word": "a",
+          "startMs": 40872.9,
+          "endMs": 40952.7,
+          "speaker": "maya",
+          "phrase": "And a completely different feeling."
+        },
+        {
+          "word": "completely",
+          "startMs": 40952.7,
+          "endMs": 41657.5,
+          "speaker": "maya",
+          "phrase": "And a completely different feeling."
+        },
+        {
+          "word": "different",
+          "startMs": 41670.8,
+          "endMs": 41989.9,
+          "speaker": "maya",
+          "phrase": "And a completely different feeling."
+        },
+        {
+          "word": "feeling",
+          "startMs": 41989.9,
+          "endMs": 42548.4,
+          "speaker": "maya",
+          "phrase": "And a completely different feeling."
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Same bills, same home.",
+          "speaker": "theo",
+          "lineIndex": 0,
+          "startMs": 38278.3,
+          "endMs": 40169.0,
+          "startWord": 0,
+          "endWord": 3
+        },
+        {
+          "text": "And a completely different feeling.",
+          "speaker": "maya",
+          "lineIndex": 1,
+          "startMs": 40128.0,
+          "endMs": 42808.0,
+          "startWord": 4,
+          "endWord": 8
+        }
+      ]
+    }
+  }
+}

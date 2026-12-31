@@ -1,0 +1,27 @@
+{
+  "name": "remotion-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fnoura Studio 3D vertical reels (React Three Fiber + Remotion)",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit --strict --jsx react-jsx --module esnext --target es2022 --moduleResolution bundler --resolveJsonModule --esModuleInterop --skipLibCheck --lib es2022,dom src/index.ts",
+    "audit:copy": "node scripts/audit-copy.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.170.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  }
+}

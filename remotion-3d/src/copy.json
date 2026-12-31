@@ -1,0 +1,204 @@
+{
+  "brand": "FNOURA STUDIO",
+  "productName": "2027 OUR MONEY, OUR PLAN",
+  "scenes": {
+    "table": {
+      "index": "01",
+      "eyebrow": "THE TABLE",
+      "headline": ["The planner", "that finally", "clicked."],
+      "meta": "2027 OUR MONEY, OUR PLAN",
+      "pill": "PRINT · TYPE · CLICKABLE TABLET"
+    },
+    "pages": {
+      "index": "02",
+      "eyebrow": "TWO PAGES",
+      "headline": ["One page for income.", "One for what", "you actually spent."],
+      "pills": ["PAGE 07 · INCOME & FAIR SPLIT", "PAGE 14 · SHARED EXPENSES"]
+    },
+    "tablet": {
+      "index": "03",
+      "eyebrow": "THE TABLET",
+      "headline": ["January plan.", "April check-in.", "The money meeting."],
+      "pill": "JAN → APR → PAGE 23"
+    },
+    "cta": {
+      "index": "04",
+      "eyebrow": "FNOURA STUDIO",
+      "headline": ["Money talks.", "Make them", "easier."],
+      "button": "COMMENT “PLAN”",
+      "subline": "THE 2027 COUPLES BUDGET PLANNER"
+    }
+  },
+  "subtitles": {
+    "table": [
+      [
+        { "shot": "cover", "text": "Stop splitting every bill." },
+        { "shot": "claim", "text": "Equal splits feel unfair." },
+        { "shot": "earn", "text": "Fair starts with your income." }
+      ],
+      [
+        { "shot": "cover", "text": "Stop splitting every bill." },
+        { "shot": "claim", "text": "Equal still feels unfair." },
+        { "shot": "earn", "text": "Fair starts with real income." }
+      ],
+      [
+        { "shot": "cover", "text": "Split bills by income." },
+        { "shot": "claim", "text": "Equal feels unfair." },
+        { "shot": "earn", "text": "Fair starts with each real income." }
+      ]
+    ],
+    "pages": [
+      [
+        { "shot": "income", "text": "One page shows all income." },
+        { "shot": "expenses", "text": "One page tracks shared bills." },
+        { "shot": "leftover", "text": "The real leftover, in plain sight." },
+        { "shot": "together", "text": "You both see everything." }
+      ],
+      [
+        { "shot": "income", "text": "One page shows each income." },
+        { "shot": "expenses", "text": "One page tracks all expenses." },
+        { "shot": "leftover", "text": "The leftover, finally crystal clear." },
+        { "shot": "together", "text": "Both see the same numbers." }
+      ],
+      [
+        { "shot": "income", "text": "Page seven shows all income." },
+        { "shot": "expenses", "text": "Page fourteen tracks all bills." },
+        { "shot": "leftover", "text": "See exactly what is left over." },
+        { "shot": "together", "text": "No guesswork or arguments." }
+      ]
+    ],
+    "tablet": [
+      [
+        { "shot": "january", "text": "Plan the month in January." },
+        { "shot": "budget", "text": "Set the shared budget together." },
+        { "shot": "april", "text": "Check your progress in April." },
+        { "shot": "meeting", "text": "Hold a real money meeting." }
+      ],
+      [
+        { "shot": "january", "text": "Build the month every January." },
+        { "shot": "budget", "text": "Make a shared budget today." },
+        { "shot": "april", "text": "Review what changed in April." },
+        { "shot": "meeting", "text": "Then talk about it together." }
+      ],
+      [
+        { "shot": "january", "text": "Start your own January plan." },
+        { "shot": "budget", "text": "Agree on a shared budget." },
+        { "shot": "april", "text": "Review what changed in April." },
+        { "shot": "meeting", "text": "Hold the monthly money meeting." }
+      ]
+    ],
+    "cta": [
+      [
+        { "shot": "button", "text": "Comment PLAN for the link." },
+        { "shot": "bio", "text": "It's right there in my bio." },
+        { "shot": "follow", "text": "Follow me for one daily money move every day." }
+      ],
+      [
+        { "shot": "button", "text": "Comment PLAN to get it." },
+        { "shot": "bio", "text": "It is right in my bio." },
+        { "shot": "follow", "text": "Follow me for one daily money tip every day." }
+      ],
+      [
+        { "shot": "button", "text": "Comment PLAN to get the link." },
+        { "shot": "bio", "text": "It's right there in my bio." },
+        { "shot": "follow", "text": "Follow me for one money move every day." }
+      ]
+    ]
+  },
+  "story3d": {
+    "brand": "FNOURA STUDIO",
+    "productName": "2027 OUR MONEY, OUR PLAN",
+    "characters": {
+      "maya": { "name": "MAYA" },
+      "theo": { "name": "THEO" }
+    },
+    "scenes": {
+      "night": {
+        "index": "01",
+        "eyebrow": "THE SILENT SCORE",
+        "headline": ["No fight.", "Just silence."],
+        "dialogue": [
+          { "speaker": "maya", "text": "We split everything fifty-fifty." },
+          { "speaker": "theo", "text": "So why does it still feel unfair?" }
+        ]
+      },
+      "phone": {
+        "index": "02",
+        "eyebrow": "HIS PHONE · HER BILLS",
+        "headline": ["He remembers", "the groceries."],
+        "dialogue": [
+          { "speaker": "theo", "text": "I remember the groceries." },
+          { "speaker": "maya", "text": "I remember the bills." }
+        ]
+      },
+      "walk": {
+        "index": "03",
+        "eyebrow": "THE KITCHEN TABLE",
+        "headline": ["A calmer place", "to talk."],
+        "dialogue": [
+          { "speaker": "theo", "text": "Kitchen table?" },
+          { "speaker": "maya", "text": "Kitchen table." }
+        ]
+      },
+      "rent": {
+        "index": "04",
+        "eyebrow": "THE SAME BILL",
+        "headline": ["Same rent.", "Same split."],
+        "dialogue": [
+          { "speaker": "maya", "text": "Rent is two thousand a month." },
+          { "speaker": "theo", "text": "Fifty-fifty. Like always." }
+        ],
+        "plaque": ["$2,000", "RENT"],
+        "chip": "50 / 50 EVERY MONTH"
+      },
+      "split": {
+        "index": "05",
+        "eyebrow": "THE WEIGHT OF HALF",
+        "headline": ["Same half.", "Different weight."],
+        "dialogue": [
+          { "speaker": "maya", "text": "Your half is a quarter of your pay." },
+          { "speaker": "theo", "text": "Yours is only seventeen percent." },
+          { "speaker": "maya", "text": "Fifty-fifty isn't fair." }
+        ],
+        "maya": ["MAYA", "17%", "OF INCOME"],
+        "theo": ["THEO", "25%", "OF INCOME"]
+      },
+      "lamp": {
+        "index": "06",
+        "eyebrow": "THE CALM TABLE",
+        "headline": ["Before 2027,", "one calm table."],
+        "dialogue": [
+          { "speaker": "theo", "text": "So what do we do?" },
+          { "speaker": "maya", "text": "We try one calm table." }
+        ],
+        "chip": "ONE TABLE · ONE PLAN"
+      },
+      "pages": {
+        "index": "07",
+        "eyebrow": "THE PAGES",
+        "headline": ["Both incomes.", "Every receipt."],
+        "dialogue": [
+          { "speaker": "maya", "text": "One page maps both incomes. The other tracks shared receipts." },
+          { "speaker": "theo", "text": "So the split shifts to sixty-forty, instead of fifty-fifty." }
+        ],
+        "labels": [
+          "COMBINED INCOME & FAIR-SPLIT SETUP",
+          "SHARED EXPENSES TRACKER",
+          "MONTHLY MONEY MEETING"
+        ],
+        "split": ["60%", "$1,200", "40%", "$800"]
+      },
+      "sofa": {
+        "index": "08",
+        "eyebrow": "THE DIFFERENCE",
+        "headline": ["Same bills.", "New feeling."],
+        "dialogue": [
+          { "speaker": "theo", "text": "Same bills, same home." },
+          { "speaker": "maya", "text": "And a completely different feeling." }
+        ],
+        "chip": "ONE CALM MONEY HABIT",
+        "follow": "Follow for more money talks"
+      }
+    }
+  }
+}

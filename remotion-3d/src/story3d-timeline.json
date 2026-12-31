@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 1326,
+  "characters": {
+    "maya": {
+      "name": "MAYA",
+      "voice": "en-US-AvaMultilingualNeural",
+      "pitch": "-5Hz",
+      "volume": 1.0
+    },
+    "theo": {
+      "name": "THEO",
+      "voice": "en-US-BrianMultilingualNeural",
+      "pitch": "-2Hz",
+      "volume": 0.94
+    }
+  },
+  "music": {
+    "file": "music.wav",
+    "gain": 0.13,
+    "fadeInSec": 0.4,
+    "fadeOutSec": 1.25
+  },
+  "scenes": [
+    {
+      "id": "night",
+      "startFrame": 0,
+      "durationInFrames": 156,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -6,
+      "maxRate": -2,
+      "lineGapFrames": 7,
+      "sfx": [
+        { "frame": 26, "file": "tick.wav", "gain": 0.24 },
+        { "frame": 58, "file": "tick.wav", "gain": 0.16 },
+        { "frame": 138, "file": "whoosh.wav", "gain": 0.1 }
+      ]
+    },
+    {
+      "id": "phone",
+      "startFrame": 156,
+      "durationInFrames": 108,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -4,
+      "maxRate": 0,
+      "lineGapFrames": 8,
+      "sfx": [
+        { "frame": 6, "file": "tap.wav", "gain": 0.12 },
+        { "frame": 13, "file": "phone-buzz.wav", "gain": 0.46 }
+      ]
+    },
+    {
+      "id": "walk",
+      "startFrame": 264,
+      "durationInFrames": 120,
+      "voDelayFrames": 6,
+      "tailFrames": 8,
+      "targetRate": -6,
+      "maxRate": -2,
+      "lineGapFrames": 7,
+      "sfx": [
+        { "frame": 30, "file": "tap.wav", "gain": 0.12 },
+        { "frame": 40, "file": "tap.wav", "gain": 0.14 },
+        { "frame": 50, "file": "tap.wav", "gain": 0.12 },
+        { "frame": 60, "file": "tap.wav", "gain": 0.14 },
+        { "frame": 70, "file": "tap.wav", "gain": 0.12 },
+        { "frame": 80, "file": "tap.wav", "gain": 0.13 }
+      ]
+    },
+    {
+      "id": "rent",
+      "startFrame": 384,
+      "durationInFrames": 162,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -6,
+      "maxRate": -2,
+      "lineGapFrames": 7,
+      "sfx": [
+        { "frame": 4, "file": "whoosh.wav", "gain": 0.12 },
+        { "atWord": "thousand", "offsetFrames": 2, "file": "stamp.wav", "gain": 0.38 }
+      ]
+    },
+    {
+      "id": "split",
+      "startFrame": 546,
+      "durationInFrames": 210,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -4,
+      "maxRate": 0,
+      "lineGapFrames": 7,
+      "sfx": [
+        { "frame": 2, "file": "whoosh.wav", "gain": 0.1 },
+        { "atWord": "quarter", "offsetFrames": -2, "file": "stamp.wav", "gain": 0.24 },
+        { "atWord": "fair", "offsetFrames": -2, "file": "shimmer.wav", "gain": 0.12 }
+      ]
+    },
+    {
+      "id": "lamp",
+      "startFrame": 756,
+      "durationInFrames": 108,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -4,
+      "maxRate": 0,
+      "lineGapFrames": 8,
+      "sfx": [
+        { "frame": 2, "file": "whoosh.wav", "gain": 0.1 },
+        { "frame": 18, "file": "click.wav", "gain": 0.5 },
+        { "frame": 18, "file": "warm-bloom.wav", "gain": 0.3 }
+      ]
+    },
+    {
+      "id": "pages",
+      "startFrame": 864,
+      "durationInFrames": 282,
+      "voDelayFrames": 4,
+      "tailFrames": 8,
+      "targetRate": -4,
+      "maxRate": 0,
+      "lineGapFrames": 7,
+      "sfx": [
+        { "frame": 10, "file": "paper.wav", "gain": 0.3 },
+        { "atWord": "other", "offsetFrames": -2, "file": "paper.wav", "gain": 0.2 },
+        { "atWord": "sixty-forty", "offsetFrames": -2, "file": "shimmer.wav", "gain": 0.12 },
+        { "atWord": "sixty-forty", "offsetFrames": 0, "file": "tap.wav", "gain": 0.22 },
+        { "atWord": "instead", "offsetFrames": 0, "file": "tick.wav", "gain": 0.12 }
+      ]
+    },
+    {
+      "id": "sofa",
+      "startFrame": 1146,
+      "durationInFrames": 180,
+      "voDelayFrames": 4,
+      "tailFrames": 10,
+      "targetRate": -6,
+      "maxRate": -2,
+      "lineGapFrames": 8,
+      "sfx": [
+        { "frame": 8, "file": "warm-bloom.wav", "gain": 0.14 },
+        { "atWord": "different", "offsetFrames": -2, "file": "tick.wav", "gain": 0.12 },
+        { "frame": 136, "file": "chime.wav", "gain": 0.18 }
+      ]
+    }
+  ]
+}
